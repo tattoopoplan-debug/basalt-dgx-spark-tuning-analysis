@@ -5,7 +5,7 @@ Basalt 推理引擎在 DGX Spark（GB10）上运行 Qwen4-35B-A3B 的配方调�
 ## 文档
 
 - [完整分析（Markdown）](basalt-spark-tuning-analysis.md)
-- Wiki 页：[Home](../../wiki)
+- Wiki 页：[Home](https://github.com/tattoopoplan-debug/basalt-dgx-spark-tuning-analysis/wiki)
 
 ## 结论速览
 
